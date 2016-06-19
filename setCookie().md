@@ -12,4 +12,5 @@ Example:
 
 This example would set the cookie 'username' for 40 days to 'howtoweb'
 
-Next: 
+Previous:[Introduction](https://github.com/howtoweb/jPlusScript/wiki/)
+Next: [getCookie()](https://github.com/howtoweb/jPlusScript/wiki/getCookie())
